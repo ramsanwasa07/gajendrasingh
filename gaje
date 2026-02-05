@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gajendra Singh | Official Page</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+        }
+
+        .card {
+            background: #ffffff;
+            color: #333;
+            width: 90%;
+            max-width: 420px;
+            border-radius: 16px;
+            padding: 35px 25px;
+            text-align: center;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+
+        .profile-icon {
+            width: 90px;
+            height: 90px;
+            background: #2c5364;
+            border-radius: 50%;
+            margin: 0 auto 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        h1 {
+            margin: 10px 0;
+            font-size: 26px;
+        }
+
+        p {
+            font-size: 15px;
+            color: #555;
+            margin-bottom: 25px;
+        }
+
+        .btn {
+            display: inline-block;
+            width: 100%;
+            padding: 14px 0;
+            background: #25D366;
+            color: #fff;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: 10px;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #1ebe5d;
+        }
+
+        footer {
+            margin-top: 20px;
+            font-size: 12px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="profile-icon">GS</div>
+
+        <h1>Gajendra Singh</h1>
+        <p>Meet to the Gajendra Singh</p>
+
+        <a 
+            href="https://wa.me/qr/OVBONCQF7VH4O1" 
+            class="btn" 
+            target="_blank">
+            Join WhatsApp Link
+        </a>
+
+        <footer>
+            © 2026 Gajendra Singh
+        </footer>
+    </div>
+
+</body>
+</html>
